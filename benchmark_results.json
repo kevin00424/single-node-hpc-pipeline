@@ -1,0 +1,285 @@
+{
+  "generated_at": "2026-12-07T17:33:00.306946+00:00",
+  "hardware": {
+    "logical_cores": 12,
+    "numba_threads": 12,
+    "jit_warmup_sec": 0.316
+  },
+  "dataset": {
+    "name": "MovieLens-32M",
+    "total_rows": 32000204,
+    "max_movie_id": 292757,
+    "global_mean_rating": 3.5404,
+    "global_std_rating": 1.059,
+    "high_rating_count": 15938231,
+    "high_rating_ratio_pct": 49.81
+  },
+  "storage_io": {
+    "csv_size_mb": 836.45,
+    "csv_size_estimated": false,
+    "parquet_size_mb": 203.47,
+    "size_reduction_pct": 75.67,
+    "csv_single_read_sec": 3.3601,
+    "parquet_full_read_sec": 0.4801,
+    "parquet_pruned_pushdown_sec": 0.0935,
+    "filtered_high_rating_rows": 15938231,
+    "io_speedup_x": 35.95
+  },
+  "compute_benchmarks": {
+    "reduction": {
+      "serial_ms": 10.616,
+      "parallel_ms": 3.699,
+      "serial_median_ms": 10.789,
+      "parallel_median_ms": 4.594,
+      "speedup_x": 2.87,
+      "throughput_mrows_sec": 8651.7,
+      "bandwidth_gbs": 34.61
+    },
+    "prefix_scan": {
+      "serial_ms": 20.82,
+      "parallel_ms": 14.283,
+      "serial_median_ms": 21.12,
+      "parallel_median_ms": 14.544,
+      "speedup_x": 1.46,
+      "bandwidth_gbs": 26.89,
+      "max_rel_error": 0.0
+    },
+    "groupby": {
+      "serial_ms": 34.957,
+      "parallel_ms": 17.43,
+      "serial_median_ms": 35.016,
+      "parallel_median_ms": 21.915,
+      "speedup_x": 2.01,
+      "bandwidth_gbs": 14.69
+    }
+  },
+  "top10_movies": [
+    {
+      "rank": 1,
+      "movieId": 318,
+      "title": "Shawshank Redemption, The (1994)",
+      "genres": "Crime|Drama",
+      "avg_rating": 4.4046,
+      "review_count": 102929
+    },
+    {
+      "rank": 2,
+      "movieId": 858,
+      "title": "Godfather, The (1972)",
+      "genres": "Crime|Drama",
+      "avg_rating": 4.317,
+      "review_count": 66440
+    },
+    {
+      "rank": 3,
+      "movieId": 202439,
+      "title": "Parasite (2019)",
+      "genres": "Comedy|Drama",
+      "avg_rating": 4.3123,
+      "review_count": 11670
+    },
+    {
+      "rank": 4,
+      "movieId": 1203,
+      "title": "12 Angry Men (1957)",
+      "genres": "Drama",
+      "avg_rating": 4.2653,
+      "review_count": 21863
+    },
+    {
+      "rank": 5,
+      "movieId": 50,
+      "title": "Usual Suspects, The (1995)",
+      "genres": "Crime|Mystery|Thriller",
+      "avg_rating": 4.2651,
+      "review_count": 67750
+    },
+    {
+      "rank": 6,
+      "movieId": 1221,
+      "title": "Godfather: Part II, The (1974)",
+      "genres": "Crime|Drama",
+      "avg_rating": 4.2645,
+      "review_count": 43111
+    },
+    {
+      "rank": 7,
+      "movieId": 2019,
+      "title": "Seven Samurai (Shichinin no samurai) (1954)",
+      "genres": "Action|Adventure|Drama",
+      "avg_rating": 4.2496,
+      "review_count": 16531
+    },
+    {
+      "rank": 8,
+      "movieId": 527,
+      "title": "Schindler's List (1993)",
+      "genres": "Drama|War",
+      "avg_rating": 4.237,
+      "review_count": 73849
+    },
+    {
+      "rank": 9,
+      "movieId": 2959,
+      "title": "Fight Club (1999)",
+      "genres": "Action|Crime|Drama|Thriller",
+      "avg_rating": 4.2288,
+      "review_count": 77332
+    },
+    {
+      "rank": 10,
+      "movieId": 904,
+      "title": "Rear Window (1954)",
+      "genres": "Mystery|Thriller",
+      "avg_rating": 4.2267,
+      "review_count": 24883
+    }
+  ],
+  "yearly_trends": [
+    {
+      "year": 1995,
+      "count": 4,
+      "avg_rating": 3.75
+    },
+    {
+      "year": 1996,
+      "count": 1571368,
+      "avg_rating": 3.5462
+    },
+    {
+      "year": 1997,
+      "count": 685388,
+      "avg_rating": 3.5888
+    },
+    {
+      "year": 1998,
+      "count": 301691,
+      "avg_rating": 3.514
+    },
+    {
+      "year": 1999,
+      "count": 1174629,
+      "avg_rating": 3.6167
+    },
+    {
+      "year": 2000,
+      "count": 1912322,
+      "avg_rating": 3.5765
+    },
+    {
+      "year": 2001,
+      "count": 1160098,
+      "avg_rating": 3.5335
+    },
+    {
+      "year": 2002,
+      "count": 849762,
+      "avg_rating": 3.4847
+    },
+    {
+      "year": 2003,
+      "count": 1011000,
+      "avg_rating": 3.4739
+    },
+    {
+      "year": 2004,
+      "count": 1139068,
+      "avg_rating": 3.4307
+    },
+    {
+      "year": 2005,
+      "count": 1752573,
+      "avg_rating": 3.434
+    },
+    {
+      "year": 2006,
+      "count": 1141704,
+      "avg_rating": 3.4657
+    },
+    {
+      "year": 2007,
+      "count": 1023813,
+      "avg_rating": 3.4705
+    },
+    {
+      "year": 2008,
+      "count": 1117071,
+      "avg_rating": 3.5408
+    },
+    {
+      "year": 2009,
+      "count": 890696,
+      "avg_rating": 3.5071
+    },
+    {
+      "year": 2010,
+      "count": 860073,
+      "avg_rating": 3.534
+    },
+    {
+      "year": 2011,
+      "count": 729301,
+      "avg_rating": 3.5622
+    },
+    {
+      "year": 2012,
+      "count": 695493,
+      "avg_rating": 3.609
+    },
+    {
+      "year": 2013,
+      "count": 563301,
+      "avg_rating": 3.6454
+    },
+    {
+      "year": 2014,
+      "count": 518537,
+      "avg_rating": 3.6116
+    },
+    {
+      "year": 2015,
+      "count": 1743866,
+      "avg_rating": 3.5593
+    },
+    {
+      "year": 2016,
+      "count": 1918739,
+      "avg_rating": 3.5364
+    },
+    {
+      "year": 2017,
+      "count": 1827953,
+      "avg_rating": 3.5484
+    },
+    {
+      "year": 2018,
+      "count": 1391057,
+      "avg_rating": 3.5707
+    },
+    {
+      "year": 2019,
+      "count": 1385467,
+      "avg_rating": 3.5789
+    },
+    {
+      "year": 2020,
+      "count": 1688159,
+      "avg_rating": 3.5988
+    },
+    {
+      "year": 2021,
+      "count": 1239912,
+      "avg_rating": 3.5828
+    },
+    {
+      "year": 2022,
+      "count": 913105,
+      "avg_rating": 3.4997
+    },
+    {
+      "year": 2023,
+      "count": 794054,
+      "avg_rating": 3.5695
+    }
+  ]
+}
